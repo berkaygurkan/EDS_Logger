@@ -1,5 +1,7 @@
-# EDS_Logger
- One DOF EDS System STM32 and MATLAB Files
+# EDS Logger
+
+STM32 firmware and MATLAB files from an earlier one-degree-of-freedom experimental setup. The firmware interfaces with the motor drive and sensors; the notes below document the wiring and USB data-logging connection.
+
 
 
 # Wiring Diagram
