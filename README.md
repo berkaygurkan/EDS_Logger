@@ -1,6 +1,6 @@
 # EDS Logger
 
-STM32 firmware and MATLAB files from an earlier one-degree-of-freedom experimental setup. The firmware interfaces with the motor drive and sensors; the notes below document the wiring and USB data-logging connection.
+STM32 firmware and MATLAB files from a one-degree-of-freedom experimental setup. The firmware interfaces with the motor drive and sensors; the notes below document the wiring and USB data-logging connection.
 
 
 
